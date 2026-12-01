@@ -214,7 +214,7 @@ var QS=[
 {k:'feel',q:'How are you feeling about your day? Pick the emoji.'}
 ];
 var MSG=[
-"Enhe enhe, nani huyu anasmile beyond limit? Where do I even start? Leo wacha niseme kidogo😂",
+"Enhe enhe, nani huyu anasmile beyond limit? Where do I even start? Leo wacha niongee initoke😂",
 "I just want you to know you’re such an amazing person. Honestly, you’ve been one of the nicest surprises this year, and I’m genuinely glad I got to know you.",
 "Gladys, you’re a 10/10? Nah, umevunja scale kabisa! 😂 You’re beautiful, have such a lovely personality, and somehow manage to make me smile even through the simplest conversations.",
 "From strangers to strangers who somehow know each other so well😂😂.",
@@ -266,7 +266,7 @@ function feel(s){var E=[['🥳','Celebrating'],['😌','Peaceful'],['🥹','Emot
 function react(r){confetti(60);
  put('<div class="big hop">'+r.e+'</div><h2>'+r.m+'</h2>'+(r.s?'<p>'+r.s+'</p>':'')+'<div class="acts"><button class="btn pri" id="nx" type="button">Next ➜</button></div>');
  $('#nx').onclick=function(){qi++;if(qi<QS.length)ask();else opener()}}
-function opener(){put('<div class="big hop">💌</div><h2>That’s all my questions…</h2><p>But there’s one last thing. I wrote it myself, just for you.</p><div class="acts"><button class="btn pri" id="go" type="button">Open it 💌</button></div>');
+function opener(){put('<div class="big hop">💌</div><h2>That’s all my questions…</h2><p>But there’s one last thing, just for you.</p><div class="acts"><button class="btn pri" id="go" type="button">Open it 💌</button></div>');
  $('#go').onclick=letter}
 function letter(){confetti(120);
  put('<div class="big hop">🎂❤️🎈</div><h2>Happy birthday, '+CFG.her+'!</h2><div class="letter">'+MSG.map(function(p){return '<p>'+p+'</p>'}).join('')+'</div><div class="acts"><button class="btn pri" id="go" type="button">One last surprise 🎁</button></div>');
